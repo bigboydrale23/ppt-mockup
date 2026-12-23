@@ -128,6 +128,7 @@ header{position:sticky;top:0;z-index:20}header .wrap{height:92px;gap:26px}
 .vs i::after{content:"";display:block;height:100%;width:0;background:#fff}.vs .on i::after{animation:fill var(--d,10s) linear forwards}@keyframes fill{to{width:100%}}
 .stats{margin-top:-84px}.tile .bg,.pc .bg{transition:transform .8s ease}.tile:hover .bg,.pc:hover .bg{transform:scale(1.05)}
 .tile::after{background:linear-gradient(180deg,rgba(14,38,74,0) 30%,rgba(14,38,74,.9) 100%)}
+.tile:nth-child(n+5)::after{background:linear-gradient(180deg,rgba(14,38,74,0) 22%,rgba(14,38,74,.68) 58%,rgba(14,38,74,.94) 100%)}
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:22px}
 .pc{position:relative;border-radius:16px;overflow:hidden;height:380px;color:#fff}.pc.w6{grid-column:span 6;height:460px}.pc.w4{grid-column:span 4}
 .pc .bg{position:absolute;inset:0;background-size:cover;background-position:center}
